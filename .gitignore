@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# SecureShare project sensitive files
+*.key
+file_store/
+uploads/
+downloads/
